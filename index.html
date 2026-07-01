@@ -1,38 +1,394 @@
 <!DOCTYPE html>
+
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RoutineCash 개인정보처리방침</title>
 </head>
-<body style="font-family: sans-serif; padding: 40px; line-height: 1.7;">
+<body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; padding: 40px; line-height: 1.7; max-width: 960px; margin: 0 auto; color: #222;">
   <h1>RoutineCash 개인정보처리방침</h1>
 
-  <p>RoutineCash(이하 "앱")는 이용자의 개인정보를 중요하게 생각하며 관련 법령을 준수합니다.</p>
+  <p>시행일: 2026년 7월 1일</p>
 
-  <h2>1. 수집하는 정보</h2>
+  <p>
+    RoutineCash(이하 “앱”)는 이용자의 개인정보와 건강 관련 데이터를 중요하게 생각하며,
+    관련 법령 및 Google Play 정책을 준수합니다.
+  </p>
+
+  <h2>1. 수집 또는 접근하는 정보</h2>
   <ul>
     <li>Google 로그인 이메일 주소</li>
-    <li>사용자 식별 정보</li>
+    <li>사용자 식별 정보(Firebase UID)</li>
     <li>앱 이용 기록</li>
+    <li>포인트 및 보상 내역</li>
+    <li>광고 시청 및 보상 처리 기록</li>
+    <li>Health Connect 걸음 수 데이터(Steps)</li>
   </ul>
 
   <h2>2. 정보 사용 목적</h2>
   <ul>
-    <li>로그인 기능 제공</li>
-    <li>포인트 및 보상 관리</li>
-    <li>앱 서비스 개선</li>
+    <li>Google 로그인 및 사용자 인증</li>
+    <li>포인트 적립, 사용, 보상 관리</li>
+    <li>출석, 수분, 걷기, 스트레칭 루틴 기능 제공</li>
+    <li>걷기 목표 달성 여부 확인</li>
+    <li>앱 내 보상 및 교환소 기능 제공</li>
+    <li>부정 이용 방지 및 서비스 안정성 개선</li>
+    <li>광고 제공 및 보상형 광고 처리</li>
   </ul>
 
-  <h2>3. 광고 및 분석</h2>
-  <p>앱은 Google AdMob 등의 광고 서비스를 사용할 수 있습니다.</p>
+  <h2>3. Google 로그인 및 Firebase 사용</h2>
+  <p>
+    앱은 Google 로그인 기능을 제공하기 위해 Firebase Authentication을 사용합니다.
+    로그인 시 Google 계정 이메일 주소와 Firebase 사용자 식별 정보가 처리될 수 있습니다.
+  </p>
 
-  <h2>4. 개인정보 보관 및 삭제</h2>
-  <p>사용자는 앱 삭제 또는 개발자 문의를 통해 개인정보 삭제를 요청할 수 있습니다.</p>
+  <p>
+    앱은 Firebase Firestore를 사용하여 사용자의 포인트 잔액, 포인트 거래 내역,
+    보유 아이템, 보상 내역 등을 저장할 수 있습니다.
+  </p>
 
-  <h2>5. 문의</h2>
+  <h2>4. Health Connect 및 걸음 수 데이터 처리</h2>
+  <p>
+    앱은 사용자의 명시적인 동의를 받은 경우에만 Android Health Connect를 통해
+    걸음 수(Steps) 데이터를 읽습니다.
+  </p>
+
+  <p>
+    앱은 Health Connect 데이터에 대해 읽기 권한만 요청하며,
+    Health Connect 데이터를 수정하거나 기록하지 않습니다.
+  </p>
+
+  <h3>4-1. 접근하는 Health Connect 데이터</h3>
+  <ul>
+    <li>걸음 수 데이터(Steps)</li>
+  </ul>
+
+  <h3>4-2. Health Connect 데이터 사용 목적</h3>
+  <p>앱은 Health Connect 걸음 수 데이터를 다음 목적에 한해서만 사용합니다.</p>
+  <ul>
+    <li>사용자의 일일 걷기 루틴 진행률 계산</li>
+    <li>걷기 목표 달성 여부 확인</li>
+    <li>걷기 미션 완료 시 앱 내 포인트 지급</li>
+    <li>앱 내 걷기 진행률 표시</li>
+  </ul>
+
+  <p>
+    Health Connect 걸음 수 데이터가 없으면 앱은 사용자의 걷기 목표 달성 여부를
+    정확히 확인할 수 없으며, 걷기 루틴 보상 기능을 정상적으로 제공할 수 없습니다.
+  </p>
+
+  <h3>4-3. Health Connect 데이터를 사용하지 않는 목적</h3>
+  <p>앱은 Health Connect 데이터를 다음 목적으로 사용하지 않습니다.</p>
+  <ul>
+    <li>광고 목적</li>
+    <li>사용자 프로파일링</li>
+    <li>제3자 판매</li>
+    <li>의료 진단 또는 치료</li>
+    <li>보험 심사</li>
+    <li>신용 평가</li>
+    <li>걷기 루틴 기능과 무관한 분석 또는 마케팅</li>
+  </ul>
+
+  <h3>4-4. Health Connect 데이터 공유</h3>
+  <p>
+    앱은 Health Connect 걸음 수 데이터를 광고주에게 제공하지 않으며,
+    판매하지 않습니다.
+  </p>
+
+  <p>
+    Health Connect 걸음 수 데이터는 앱 내 걷기 루틴 진행률 계산 및 보상 지급 기능을
+    제공하기 위한 목적으로만 사용됩니다.
+  </p>
+
+  <h3>4-5. Health Connect 데이터 보관 정책</h3>
+  <p>
+    앱은 Health Connect의 원본 걸음 수 데이터를 서버에 영구 저장하지 않습니다.
+  </p>
+
+  <p>
+    걸음 수 데이터는 사용자의 걷기 진행률과 보상 지급 가능 여부를 계산하기 위해
+    필요한 시점에만 읽습니다.
+  </p>
+
+  <p>
+    앱은 원본 Health Connect 걸음 수 기록을 Firebase Firestore에 저장하지 않습니다.
+    다만, 걷기 미션 완료 여부, 지급된 포인트, 보상 내역과 같은 앱 내 활동 기록은
+    부정 이용 방지, 포인트 내역 확인, 서비스 운영을 위해 Firebase Firestore에
+    저장될 수 있습니다.
+  </p>
+
+  <p>
+    사용자는 언제든지 Android Health Connect 설정에서 RoutineCash의 Health Connect
+    권한을 철회할 수 있습니다. 권한을 철회하면 걷기 루틴 자동 측정 및 관련 보상
+    기능이 제한될 수 있습니다.
+  </p>
+
+  <h2>5. 광고 서비스</h2>
+  <p>
+    앱은 Google AdMob을 통해 광고를 표시할 수 있습니다.
+    광고 제공 과정에서 Google이 기기 정보, 광고 식별자, 광고 상호작용 정보 등을
+    처리할 수 있습니다.
+  </p>
+
+  <p>
+    보상형 광고를 시청한 경우, 앱은 보상 지급을 위해 광고 시청 완료 여부를 확인하고
+    앱 내 포인트를 지급할 수 있습니다.
+  </p>
+
+  <h2>6. 개인정보 및 데이터 보관</h2>
+  <p>
+    앱은 서비스 제공에 필요한 기간 동안 사용자 계정 정보, 포인트 내역, 보상 내역,
+    보유 아이템 정보를 보관할 수 있습니다.
+  </p>
+
+  <p>
+    사용자가 개인정보 삭제를 요청하거나 서비스 이용을 중단하는 경우,
+    관련 법령 또는 부정 이용 방지를 위해 필요한 정보를 제외하고 합리적인 기간 내에
+    삭제합니다.
+  </p>
+
+  <p>
+    Health Connect의 원본 걸음 수 데이터는 서버에 영구 저장하지 않습니다.
+  </p>
+
+  <h2>7. 개인정보의 제3자 제공</h2>
+  <p>
+    앱은 이용자의 개인정보를 판매하지 않습니다.
+  </p>
+
+  <p>
+    앱 기능 제공을 위해 Firebase, Google AdMob 등 Google 서비스가 사용될 수 있으며,
+    이 경우 각 서비스 제공자의 개인정보처리방침이 적용될 수 있습니다.
+  </p>
+
+  <h2>8. 사용자의 권리</h2>
+  <p>사용자는 다음 권리를 가집니다.</p>
+  <ul>
+    <li>앱 권한 허용 또는 철회</li>
+    <li>Health Connect 권한 철회</li>
+    <li>개인정보 삭제 요청</li>
+    <li>앱 삭제를 통한 서비스 이용 중단</li>
+  </ul>
+
+  <p>
+    Health Connect 권한은 Android Health Connect 설정에서 언제든지 철회할 수 있습니다.
+  </p>
+
+  <h2>9. 아동 개인정보</h2>
+  <p>
+    앱은 아동을 주요 대상으로 하지 않습니다. 만약 아동의 개인정보가 부적절하게
+    수집되었다고 판단되는 경우, 아래 문의처로 연락해 주시면 필요한 조치를 취하겠습니다.
+  </p>
+
+  <h2>10. 개인정보 삭제 요청</h2>
+  <p>
+    사용자는 아래 이메일을 통해 개인정보 삭제를 요청할 수 있습니다.
+    요청 접수 후 본인 확인 및 필요한 검토를 거쳐 합리적인 기간 내 처리합니다.
+  </p>
+
+  <h2>11. 문의</h2>
+  <p>
+    개인정보 처리와 관련한 문의는 아래 이메일로 연락해 주세요.
+  </p>
   <p>Email: wgyu21@gmail.com</p>
 
-  <p>최종 수정일: 2026-05-06</p>
+  <h2>12. 개인정보처리방침 변경</h2>
+  <p>
+    본 개인정보처리방침은 법령, 정책 또는 서비스 변경에 따라 수정될 수 있습니다.
+    변경사항이 있는 경우 본 페이지를 통해 안내합니다.
+  </p>
+
+  <hr />
+
+  <h1>RoutineCash Privacy Policy</h1>
+
+  <p>Effective date: July 1, 2026</p>
+
+  <p>
+    RoutineCash (“the app”) values user privacy and health-related data and complies with
+    applicable laws and Google Play policies.
+  </p>
+
+  <h2>1. Information We Collect or Access</h2>
+  <ul>
+    <li>Google login email address</li>
+    <li>User identifier such as Firebase UID</li>
+    <li>App usage records</li>
+    <li>Point and reward history</li>
+    <li>Ad reward processing records</li>
+    <li>Health Connect step count data</li>
+  </ul>
+
+  <h2>2. Purpose of Use</h2>
+  <ul>
+    <li>To provide Google login and user authentication</li>
+    <li>To manage points, rewards, and in-app items</li>
+    <li>To provide attendance, hydration, walking, and stretching routine features</li>
+    <li>To verify walking goal completion</li>
+    <li>To provide in-app reward and exchange features</li>
+    <li>To prevent abuse and improve service stability</li>
+    <li>To provide ads and process rewarded ads</li>
+  </ul>
+
+  <h2>3. Google Login and Firebase</h2>
+  <p>
+    The app uses Firebase Authentication to provide Google login.
+    When users sign in, the app may process the user’s Google account email address
+    and Firebase user identifier.
+  </p>
+
+  <p>
+    The app uses Firebase Firestore to store point balances, point transaction history,
+    owned items, and reward history.
+  </p>
+
+  <h2>4. Health Connect and Step Data</h2>
+  <p>
+    RoutineCash reads step count data from Android Health Connect only after receiving
+    the user’s explicit permission.
+  </p>
+
+  <p>
+    RoutineCash only requests read access to step count data.
+    The app does not modify or write Health Connect data.
+  </p>
+
+  <h3>4-1. Health Connect Data Accessed</h3>
+  <ul>
+    <li>Step count data</li>
+  </ul>
+
+  <h3>4-2. Purpose of Using Health Connect Data</h3>
+  <p>RoutineCash uses Health Connect step count data only to:</p>
+  <ul>
+    <li>calculate the user’s daily walking routine progress</li>
+    <li>verify whether walking goals have been completed</li>
+    <li>award in-app points for completed walking missions</li>
+    <li>display walking progress inside the app</li>
+  </ul>
+
+  <p>
+    Without Health Connect step count data, RoutineCash cannot accurately verify walking
+    goal completion or provide the walking reward feature.
+  </p>
+
+  <h3>4-3. Purposes Not Used For</h3>
+  <p>RoutineCash does not use Health Connect data for:</p>
+  <ul>
+    <li>advertising</li>
+    <li>user profiling</li>
+    <li>sale to third parties</li>
+    <li>medical diagnosis or treatment</li>
+    <li>insurance purposes</li>
+    <li>credit evaluation</li>
+    <li>unrelated analytics or marketing</li>
+  </ul>
+
+  <h3>4-4. Data Sharing</h3>
+  <p>
+    RoutineCash does not sell Health Connect step data and does not share it with advertisers.
+  </p>
+
+  <p>
+    Health Connect step data is used only to provide walking routine progress and reward
+    features inside RoutineCash.
+  </p>
+
+  <h3>4-5. Data Retention</h3>
+  <p>
+    RoutineCash does not permanently store raw Health Connect step records on its servers.
+  </p>
+
+  <p>
+    Step data is read only when necessary to calculate walking progress and reward eligibility.
+  </p>
+
+  <p>
+    RoutineCash does not store raw Health Connect step records in Firebase Firestore.
+    However, app activity records such as walking mission completion, awarded points,
+    and reward history may be stored in Firebase Firestore for reward history,
+    service operation, and abuse prevention.
+  </p>
+
+  <p>
+    Users may revoke Health Connect permission at any time through Android Health Connect
+    settings. If permission is revoked, automatic walking progress measurement and related
+    reward features may be limited.
+  </p>
+
+  <h2>5. Advertising</h2>
+  <p>
+    The app may display ads through Google AdMob.
+    In the process of serving ads, Google may process device information, advertising ID,
+    and ad interaction information.
+  </p>
+
+  <p>
+    If users watch rewarded ads, the app may verify ad completion and provide in-app points.
+  </p>
+
+  <h2>6. Data Retention</h2>
+  <p>
+    The app may retain user account information, point history, reward history,
+    and owned item information for as long as necessary to provide the service.
+  </p>
+
+  <p>
+    When a user requests deletion or stops using the service, the app will delete applicable
+    personal data within a reasonable period, except where retention is necessary for legal,
+    security, or abuse prevention purposes.
+  </p>
+
+  <p>
+    Raw Health Connect step records are not permanently stored on our servers.
+  </p>
+
+  <h2>7. Third-Party Sharing</h2>
+  <p>
+    The app does not sell users’ personal information.
+  </p>
+
+  <p>
+    The app uses Google services such as Firebase and Google AdMob to provide app functionality.
+    These services may process data according to their own privacy policies.
+  </p>
+
+  <h2>8. User Rights</h2>
+  <p>Users may:</p>
+  <ul>
+    <li>grant or revoke app permissions</li>
+    <li>revoke Health Connect permission</li>
+    <li>request deletion of personal data</li>
+    <li>stop using the service by deleting the app</li>
+  </ul>
+
+  <p>
+    Health Connect permission can be revoked at any time from Android Health Connect settings.
+  </p>
+
+  <h2>9. Children’s Privacy</h2>
+  <p>
+    The app is not primarily directed to children. If you believe that a child’s personal data
+    has been collected inappropriately, please contact us using the email below.
+  </p>
+
+  <h2>10. Data Deletion Request</h2>
+  <p>
+    Users may request deletion of personal data by contacting us at the email address below.
+    We will process requests within a reasonable period after verifying the request.
+  </p>
+
+  <h2>11. Contact</h2>
+  <p>
+    If you have any questions about this Privacy Policy, please contact us.
+  </p>
+  <p>Email: wgyu21@gmail.com</p>
+
+  <h2>12. Changes to This Privacy Policy</h2>
+  <p>
+    This Privacy Policy may be updated due to changes in laws, policies, or app features.
+    Updates will be posted on this page.
+  </p>
 </body>
 </html>
